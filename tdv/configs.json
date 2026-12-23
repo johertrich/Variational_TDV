@@ -1,0 +1,28 @@
+{
+  "color": {
+    "in_channels": 3,
+    "num_features": 32,
+    "multiplier": 2.0,
+    "num_mb": 3,
+    "num_scales": 3,
+    "zero_mean": true,
+    "normalize_filters": false,
+    "mlp_hidden": 64,
+    "mlp_n_freq": 8,
+    "sigma_min": 0.00392156862745098,
+    "sigma_max": 0.1568627450980392
+  },
+  "gray": {
+    "in_channels": 1,
+    "num_features": 32,
+    "multiplier": 1.5,
+    "num_mb": 3,
+    "num_scales": 3,
+    "zero_mean": true,
+    "normalize_filters": false,
+    "mlp_hidden": 64,
+    "mlp_n_freq": 8,
+    "sigma_min": 0.00392156862745098,
+    "sigma_max": 0.11764705882352941
+  }
+}
