@@ -1,6 +1,6 @@
 # Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems
 
-This repo provides the implmentation corresponding the this paper: https://arxiv.org/abs/xxxx.xxxxx
+This repo provides the implmentation corresponding the this paper: [https://arxiv.org/abs/2612.39524](https://arxiv.org/abs/2612.39524)
 
 It contains weights and evaluation code for the TDV and GSTDV reconstruction. Over time we will add more examples and also the training code. Currently the following problems are supported:
 
