@@ -28,7 +28,7 @@ If you find this implementation helpful consider to cite
 @article{variational_TDV,
   title={Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems},
   author={Hertrich, Johannes and Kobler, Erich and Krimbacher, Lisa and Neumayer, Sebastian},
-  journal={arXiv preprint arXiv:xxxx.xxxxx},
+  journal={arXiv preprint arXiv:2612.39524},
   year={2026}
 }
 
